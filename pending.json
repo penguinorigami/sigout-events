@@ -1,20 +1,7 @@
 {
-  "lastUpdated": "2026-11-28T04:04:33.193Z",
-  "count": 2,
+  "lastUpdated": "2026-12-01T11:04:04.650Z",
+  "count": 1,
   "events": [
-    {
-      "title": "OTHERWORLD 2026 Festival",
-      "category": "festival",
-      "date": "2026-11-28",
-      "endDate": null,
-      "time": null,
-      "venue": "Manila",
-      "url": "https://www.otherworldfestival.asia",
-      "description": "New festival dreamscape taking over Manila with pre-sale starting Sept 1 and public onsale Sept 4, 2026.",
-      "source": "Otherworld Festival",
-      "key": "otherworld2026festival|2026-11-28",
-      "firstSeen": "2026-08-25"
-    },
     {
       "title": "wakeup&dance!",
       "category": "music",
