@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T04:19:21.517Z",
-  "totalEvents": 3,
+  "lastUpdated": "2027-01-02T02:48:34.265Z",
+  "totalEvents": 2,
   "events": [
     {
       "title": "Crosscurrents: Masterpieces of Mughal, Safavid and Ottoman Art from the Musée du Louvre",
@@ -14,19 +14,6 @@
       "source": "Asian Civilisations Museum",
       "key": "crosscurrentsmasterpiecesofmughalsafavidandottomanartfromthemusedulouvre|2026-06-19",
       "firstSeen": "2026-06-23"
-    },
-    {
-      "title": "Departures",
-      "category": "exhibition",
-      "date": "2026-11-06",
-      "endDate": "2026-12-31",
-      "time": null,
-      "venue": null,
-      "url": "https://ohopenhouse.org/",
-      "description": "Pilot programme commissioning site-responsive artworks in spaces slated for clearance or redevelopment.",
-      "source": "OH! Open House",
-      "key": "departures|2026-11-06",
-      "firstSeen": "2026-08-01"
     },
     {
       "title": "OH! Golden Mile Art Walk",
